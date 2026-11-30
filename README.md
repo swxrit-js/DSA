@@ -258,12 +258,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/swxrit-js/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/swxrit-js/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/swxrit-js/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/swxrit-js/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/swxrit-js/DSA/tree/master/0144-binary-tree-preorder-traversal) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0559-maximum-depth-of-n-ary-tree](https://github.com/swxrit-js/DSA/tree/master/0559-maximum-depth-of-n-ary-tree) |
 <!---LeetCode Topics End-->
